@@ -41,8 +41,15 @@ class PdfAType
      */
     const PDFA1_A = 'PDFA1A';
     const PDFA1_B = 'PDFA1B';
+    const PDFA2_A = 'PDFA2A';
+    const PDFA2_B = 'PDFA2B';
+    const PDFA2_U = 'PDFA2U';
     const PDFA3_A = 'PDFA3A';
     const PDFA3_B = 'PDFA3B';
+    const PDFA3_U = 'PDFA3U';
+    const PDFA4 = 'PDFA4';
+    const PDFA4_E = 'PDFA4E';
+    const PDFA4_F = 'PDFA4F';
     
     /**
      * Gets allowable values of the enum
@@ -53,8 +60,15 @@ class PdfAType
         return [
             self::PDFA1_A,
             self::PDFA1_B,
+            self::PDFA2_A,
+            self::PDFA2_B,
+            self::PDFA2_U,
             self::PDFA3_A,
             self::PDFA3_B,
+            self::PDFA3_U,
+            self::PDFA4,
+            self::PDFA4_E,
+            self::PDFA4_F,
         ];
     }
 }
