@@ -19,6 +19,7 @@ Name | Type | Description | Notes
 **row_span** | **int** | Gets or sets the row span. | [optional]
 **width** | **double** | Gets or sets the column width. | [optional]
 **html_fragment** | **string** | Gets or sets Html fragment. | [optional]
+**m_dfragment** | **string** | Gets or sets MD format fragment. | [optional]
 **images** | [**\Aspose\PDF\Model\ImageFragment[]**](ImageFragment.md) | Gets or sets ImageFragment list. | [optional]
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md) [[View Source]](../src/Aspose/PDF/Model/Cell.php)

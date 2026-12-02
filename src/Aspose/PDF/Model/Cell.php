@@ -68,6 +68,7 @@ class Cell implements ModelInterface, ArrayAccess
         'row_span' => 'int',
         'width' => 'double',
         'html_fragment' => 'string',
+        'md_fragment' => 'string',
         'images' => '\Aspose\PDF\Model\ImageFragment[]'
     ];
 
@@ -92,6 +93,7 @@ class Cell implements ModelInterface, ArrayAccess
         'row_span' => 'int32',
         'width' => 'double',
         'html_fragment' => null,
+        'md_fragment' => null,
         'images' => null
     ];
 
@@ -137,6 +139,7 @@ class Cell implements ModelInterface, ArrayAccess
         'row_span' => 'RowSpan',
         'width' => 'Width',
         'html_fragment' => 'HtmlFragment',
+        'md_fragment' => 'MDFragment',
         'images' => 'Images'
     ];
 
@@ -161,6 +164,7 @@ class Cell implements ModelInterface, ArrayAccess
         'row_span' => 'setRowSpan',
         'width' => 'setWidth',
         'html_fragment' => 'setHtmlFragment',
+        'md_fragment' => 'setMdFragment',
         'images' => 'setImages'
     ];
 
@@ -185,6 +189,7 @@ class Cell implements ModelInterface, ArrayAccess
         'row_span' => 'getRowSpan',
         'width' => 'getWidth',
         'html_fragment' => 'getHtmlFragment',
+        'md_fragment' => 'getMdFragment',
         'images' => 'getImages'
     ];
 
@@ -263,6 +268,7 @@ class Cell implements ModelInterface, ArrayAccess
         $this->container['row_span'] = isset($data['row_span']) ? $data['row_span'] : null;
         $this->container['width'] = isset($data['width']) ? $data['width'] : null;
         $this->container['html_fragment'] = isset($data['html_fragment']) ? $data['html_fragment'] : null;
+        $this->container['md_fragment'] = isset($data['md_fragment']) ? $data['md_fragment'] : null;
         $this->container['images'] = isset($data['images']) ? $data['images'] : null;
     }
 
@@ -647,6 +653,30 @@ class Cell implements ModelInterface, ArrayAccess
     public function setHtmlFragment($html_fragment)
     {
         $this->container['html_fragment'] = $html_fragment;
+
+        return $this;
+    }
+
+    /**
+     * Gets md_fragment
+     *
+     * @return string
+     */
+    public function getMdFragment()
+    {
+        return $this->container['md_fragment'];
+    }
+
+    /**
+     * Sets md_fragment
+     *
+     * @param string $md_fragment Gets or sets MD format fragment.
+     *
+     * @return $this
+     */
+    public function setMdFragment($md_fragment)
+    {
+        $this->container['md_fragment'] = $md_fragment;
 
         return $this;
     }
